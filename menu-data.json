@@ -1,0 +1,364 @@
+{
+  "chapters": [
+    {
+      "id": "fraicheur",
+      "eyebrow": "Mojitos · Soda",
+      "title": "Fraîcheur",
+      "note": "Fruits, menthe et glace pilée",
+      "image": {
+        "src": "/images/mojito.webp",
+        "thumb": "/images/qr/mojito.webp",
+        "thumbSmall": "/images/qr/mojito-160.webp",
+        "alt": "Mojito frais à la menthe et au citron vert dans un verre en cristal"
+      },
+      "sections": [
+        {
+          "id": "sec_2e1635dde5",
+          "title": "Mojitos",
+          "items": [
+            {
+              "name": "Classique",
+              "price": 700
+            },
+            {
+              "name": "Gold",
+              "price": 800
+            },
+            {
+              "name": "Anana-coco",
+              "price": 800
+            },
+            {
+              "name": "Black",
+              "price": 800
+            },
+            {
+              "name": "Fraise",
+              "price": 800
+            },
+            {
+              "name": "Bleu",
+              "price": 800
+            },
+            {
+              "name": "Green",
+              "price": 800
+            },
+            {
+              "name": "Cerise",
+              "price": 800
+            },
+            {
+              "name": "Raisin",
+              "price": 800
+            },
+            {
+              "name": "Fruit rouge",
+              "price": 900
+            }
+          ]
+        },
+        {
+          "id": "sec_8d760d758a",
+          "title": "Soda",
+          "items": [
+            {
+              "name": "Soda bouteille au choix",
+              "price": 300
+            },
+            {
+              "name": "Soda canette au choix",
+              "price": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "douceurs",
+      "eyebrow": "Pâtisserie maison",
+      "title": "Douceurs",
+      "note": "Desserts sucrés et gâteaux traditionnels",
+      "image": {
+        "src": "/images/patisserie.webp",
+        "thumb": "/images/qr/patisserie.webp",
+        "thumbSmall": "/images/qr/patisserie-160.webp",
+        "alt": "Assortiment de pâtisseries fines : éclair pistache, cheesecake et baklawa"
+      },
+      "sections": [
+        {
+          "id": "sec_c1b32b754a",
+          "title": "Nos Desserts Sucrés",
+          "items": [
+            {
+              "name": "Cheesecake",
+              "price": 600
+            },
+            {
+              "name": "Fondan",
+              "price": 500
+            },
+            {
+              "name": "Brownies",
+              "price": 500
+            },
+            {
+              "name": "Trompe l'oeil",
+              "price": 700
+            },
+            {
+              "name": "Tartelettes",
+              "price": 600
+            },
+            {
+              "name": "Gâteau au choix",
+              "price": 600
+            },
+            {
+              "name": "Cake aux amandes",
+              "price": 300
+            },
+            {
+              "name": "Cake au chocolat",
+              "price": 200
+            },
+            {
+              "name": "Cookies géant",
+              "price": 500
+            },
+            {
+              "name": "Cookies tarte",
+              "price": 600
+            }
+          ]
+        },
+        {
+          "id": "sec_d92c7d83fb",
+          "title": "Gâteau traditionnel",
+          "items": [
+            {
+              "name": "Makroud",
+              "price": 150
+            },
+            {
+              "name": "Baklawa",
+              "price": 300
+            },
+            {
+              "name": "Bradi",
+              "price": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cremes",
+      "eyebrow": "À la cuillère",
+      "title": "Crèmes & Mousses",
+      "note": "Mousses veloutées, crèmes et flans",
+      "image": {
+        "src": "/images/mousse.webp",
+        "thumb": "/images/qr/mousse.webp",
+        "thumbSmall": "/images/qr/mousse-160.webp",
+        "alt": "Mousse chocolat et pistache servie en verrine"
+      },
+      "sections": [
+        {
+          "id": "sec_bacb15a9fe",
+          "title": "Crèmes et Mousses",
+          "items": [
+            {
+              "name": "Tiramisu",
+              "price": 600
+            },
+            {
+              "name": "Mousse au chocolat",
+              "price": 500
+            },
+            {
+              "name": "Mousse à la pistache",
+              "price": 600
+            },
+            {
+              "name": "Mousse café",
+              "price": 500
+            },
+            {
+              "name": "Mousse caramel",
+              "price": 600
+            },
+            {
+              "name": "Vérines",
+              "price": 300
+            },
+            {
+              "name": "Flan au choix",
+              "price": 200
+            }
+          ]
+        },
+        {
+          "id": "sec_dc8fbeab4f",
+          "title": "Vérines",
+          "items": [
+            {
+              "name": "Flan au choix",
+              "price": 200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "eyebrow": "Torréfaction & capsules",
+      "title": "Café",
+      "note": "Pressé, glacé ou en capsule",
+      "image": {
+        "src": "/images/cafe.webp",
+        "thumb": "/images/qr/cafe.webp",
+        "thumbSmall": "/images/qr/cafe-160.webp",
+        "alt": "Tasse d’espresso à la crème dorée sur une soucoupe en porcelaine"
+      },
+      "sections": [
+        {
+          "id": "sec_ed98ed46bb",
+          "title": "Café",
+          "items": [
+            {
+              "name": "Espresso (café machine)",
+              "price": 300
+            },
+            {
+              "name": "Double espresso",
+              "price": 600
+            },
+            {
+              "name": "Café glacé",
+              "price": 500
+            },
+            {
+              "name": "Café glacé pistache",
+              "price": 600
+            },
+            {
+              "name": "Café glacé chocolat",
+              "price": 600
+            },
+            {
+              "name": "Café glacé caramel",
+              "price": 600
+            },
+            {
+              "name": "Café capsule caps",
+              "price": 400
+            },
+            {
+              "name": "Café capsule Nespresso",
+              "price": 600
+            },
+            {
+              "name": "Café capsule Lavazza",
+              "price": 700
+            },
+            {
+              "name": "Café capsule Illy",
+              "price": 700
+            },
+            {
+              "name": "Café capsule Richard",
+              "price": 800
+            },
+            {
+              "name": "Café Florio",
+              "price": 800
+            },
+            {
+              "name": "Café richard",
+              "price": 800
+            },
+            {
+              "name": "Lait chaud",
+              "price": 800
+            },
+            {
+              "name": "Latté café (café au lait)",
+              "price": 400
+            },
+            {
+              "name": "Latté chocolat",
+              "price": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cappuccino",
+      "eyebrow": "Au comptoir",
+      "title": "Cappuccino & Milkshake",
+      "note": "Mousses de lait et shakes onctueux",
+      "image": {
+        "src": "/images/milkshake.webp",
+        "thumb": "/images/qr/milkshake.webp",
+        "thumbSmall": "/images/qr/milkshake-160.webp",
+        "alt": "Milkshake pistache couronné de chantilly et d’éclats de pistaches"
+      },
+      "sections": [
+        {
+          "id": "sec_185f9f919a",
+          "title": "Cappuccino",
+          "items": [
+            {
+              "name": "Cappuccino classique",
+              "price": 500
+            },
+            {
+              "name": "Cappuccino chocolat",
+              "price": 600
+            },
+            {
+              "name": "Cappuccino caramel",
+              "price": 600
+            },
+            {
+              "name": "Cappuccino pistache",
+              "price": 700
+            },
+            {
+              "name": "Chocolat chaud",
+              "price": 500
+            }
+          ]
+        },
+        {
+          "id": "sec_ec1ec506e4",
+          "title": "Milkshake",
+          "items": [
+            {
+              "name": "Milkshake banane",
+              "price": 700
+            },
+            {
+              "name": "Milkshake chocolat",
+              "price": 700
+            },
+            {
+              "name": "Milkshake caramel",
+              "price": 800
+            },
+            {
+              "name": "Milkshake pistache",
+              "price": 800
+            },
+            {
+              "name": "Milkshake fruits secs",
+              "price": 900
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
