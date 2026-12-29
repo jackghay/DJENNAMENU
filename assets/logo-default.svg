@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <circle cx="80" cy="80" r="74" fill="none" stroke="#C8A35A" stroke-width="2.5"/>
+  <circle cx="80" cy="80" r="66" fill="#123F33"/>
+  <path d="M40 96 Q80 50 120 96" fill="none" stroke="#C8A35A" stroke-width="3" stroke-linecap="round"/>
+  <path d="M52 104 Q80 76 108 104" fill="none" stroke="#C8A35A" stroke-width="2" stroke-linecap="round"/>
+  <text x="80" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#F4ECDC" letter-spacing="2">N</text>
+  <text x="80" y="130" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#C8A35A" letter-spacing="3">RESTAURANT</text>
+</svg>

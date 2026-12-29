@@ -1,0 +1,1345 @@
+{
+  "schemaVersion": 2,
+  "isPlaceholder": false,
+  "name": {
+    "ar": "DIAR JENNA",
+    "fr": "DIAR JENNA",
+    "en": "DIAR JENNA"
+  },
+  "tagline": {
+    "ar": "الطعم الأصيل للمأكولات المنزلية",
+    "fr": "Le goût du fait maison",
+    "en": "The taste of homemade food"
+  },
+  "currency": "دج",
+  "theme": {
+    "bg": "#10110f",
+    "surface": "#171815",
+    "surface-soft": "#1d1d18",
+    "ink": "#f2ead7",
+    "muted": "#b8ad96",
+    "green": "#171a16",
+    "brass": "#c6a15a",
+    "gold": "#dfc17c",
+    "line": "rgba(207, 171, 99, .36)",
+    "line-soft": "rgba(207, 171, 99, .17)",
+    "shadow": "rgba(0, 0, 0, .38)",
+    "font": "naskh",
+    "customFont": ""
+  },
+  "logo": "",
+  "cover": "",
+  "chapters": [
+    {
+      "id": "fraicheur",
+      "eyebrow": "Mojitos · Soda",
+      "title": "Fraîcheur",
+      "note": "Fruits, menthe et glace pilée",
+      "image": {
+        "src": "/images/mojito.webp",
+        "thumb": "/images/qr/mojito.webp",
+        "thumbSmall": "/images/qr/mojito-160.webp",
+        "alt": "Mojito frais à la menthe et au citron vert dans un verre en cristal"
+      },
+      "sectionIds": [
+        "sec_2e1635dde5",
+        "sec_8d760d758a"
+      ]
+    },
+    {
+      "id": "douceurs",
+      "eyebrow": "Pâtisserie maison",
+      "title": "Douceurs",
+      "note": "Desserts sucrés et gâteaux traditionnels",
+      "image": {
+        "src": "/images/patisserie.webp",
+        "thumb": "/images/qr/patisserie.webp",
+        "thumbSmall": "/images/qr/patisserie-160.webp",
+        "alt": "Assortiment de pâtisseries fines : éclair pistache, cheesecake et baklawa"
+      },
+      "sectionIds": [
+        "sec_c1b32b754a",
+        "sec_d92c7d83fb"
+      ]
+    },
+    {
+      "id": "cremes",
+      "eyebrow": "À la cuillère",
+      "title": "Crèmes & Mousses",
+      "note": "Mousses veloutées, crèmes et flans",
+      "image": {
+        "src": "/images/mousse.webp",
+        "thumb": "/images/qr/mousse.webp",
+        "thumbSmall": "/images/qr/mousse-160.webp",
+        "alt": "Mousse chocolat et pistache servie en verrine"
+      },
+      "sectionIds": [
+        "sec_bacb15a9fe",
+        "sec_dc8fbeab4f"
+      ]
+    },
+    {
+      "id": "cafe",
+      "eyebrow": "Torréfaction & capsules",
+      "title": "Café",
+      "note": "Pressé, glacé ou en capsule",
+      "image": {
+        "src": "/images/cafe.webp",
+        "thumb": "/images/qr/cafe.webp",
+        "thumbSmall": "/images/qr/cafe-160.webp",
+        "alt": "Tasse d’espresso à la crème dorée sur une soucoupe en porcelaine"
+      },
+      "sectionIds": [
+        "sec_ed98ed46bb"
+      ]
+    },
+    {
+      "id": "cappuccino",
+      "eyebrow": "Au comptoir",
+      "title": "Cappuccino & Milkshake",
+      "note": "Mousses de lait et shakes onctueux",
+      "image": {
+        "src": "/images/milkshake.webp",
+        "thumb": "/images/qr/milkshake.webp",
+        "thumbSmall": "/images/qr/milkshake-160.webp",
+        "alt": "Milkshake pistache couronné de chantilly et d’éclats de pistaches"
+      },
+      "sectionIds": [
+        "sec_185f9f919a",
+        "sec_ec1ec506e4"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec_2e1635dde5",
+      "title": {
+        "ar": "",
+        "fr": "Mojitos",
+        "en": ""
+      },
+      "items": [
+        {
+          "id": "it_8e8e4e57fa",
+          "name": {
+            "ar": "",
+            "fr": "Classique",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 700,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_37963c6e6d",
+          "name": {
+            "ar": "",
+            "fr": "Gold",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 800,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_25e1f40a3e",
+          "name": {
+            "ar": "",
+            "fr": "Anana-coco",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 800,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_fcfa66f954",
+          "name": {
+            "ar": "",
+            "fr": "Black",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 800,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_5c9353f47a",
+          "name": {
+            "ar": "",
+            "fr": "Fraise",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 800,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_901a212ab2",
+          "name": {
+            "ar": "",
+            "fr": "Bleu",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 800,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_ab00830d8e",
+          "name": {
+            "ar": "",
+            "fr": "Green",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 800,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_aaa6a82cc9",
+          "name": {
+            "ar": "",
+            "fr": "Cerise",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 800,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_3901a0e70e",
+          "name": {
+            "ar": "",
+            "fr": "Raisin",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 800,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_b64ebc73e8",
+          "name": {
+            "ar": "",
+            "fr": "Fruit rouge",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 900,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        }
+      ]
+    },
+    {
+      "id": "sec_8d760d758a",
+      "title": {
+        "ar": "",
+        "fr": "Soda",
+        "en": ""
+      },
+      "items": [
+        {
+          "id": "it_263a37be1a",
+          "name": {
+            "ar": "",
+            "fr": "Soda bouteille au choix",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 300,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_19dd5f029f",
+          "name": {
+            "ar": "",
+            "fr": "Soda canette au choix",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 400,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        }
+      ]
+    },
+    {
+      "id": "sec_c1b32b754a",
+      "title": {
+        "ar": "",
+        "fr": "Nos Desserts Sucrés",
+        "en": ""
+      },
+      "items": [
+        {
+          "id": "it_edaea77be6",
+          "name": {
+            "ar": "",
+            "fr": "Cheesecake",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 600,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_d70f346fcd",
+          "name": {
+            "ar": "",
+            "fr": "Fondan",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 500,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_2b87836603",
+          "name": {
+            "ar": "",
+            "fr": "Brownies",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 500,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_9450d84d02",
+          "name": {
+            "ar": "",
+            "fr": "Trompe l'oeil",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 700,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_f410761818",
+          "name": {
+            "ar": "",
+            "fr": "Tartelettes",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 600,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_7a544fa0b6",
+          "name": {
+            "ar": "",
+            "fr": "Gâteau au choix",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 600,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_cc0d5dc10d",
+          "name": {
+            "ar": "",
+            "fr": "Cake aux amandes",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 300,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_f1b7b4b363",
+          "name": {
+            "ar": "",
+            "fr": "Cake au chocolat",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 200,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_7dad78521c",
+          "name": {
+            "ar": "",
+            "fr": "Cookies géant",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 500,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_a66b48b326",
+          "name": {
+            "ar": "",
+            "fr": "Cookies tarte",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 600,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        }
+      ]
+    },
+    {
+      "id": "sec_d92c7d83fb",
+      "title": {
+        "ar": "",
+        "fr": "Gâteau traditionnel",
+        "en": ""
+      },
+      "items": [
+        {
+          "id": "it_06cbb8ae4e",
+          "name": {
+            "ar": "",
+            "fr": "Makroud",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 150,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_1aa18d32b3",
+          "name": {
+            "ar": "",
+            "fr": "Baklawa",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 300,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_6aa13e1624",
+          "name": {
+            "ar": "",
+            "fr": "Arayeche",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": null,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": true,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_9e16b24cbc",
+          "name": {
+            "ar": "",
+            "fr": "Bradi",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 400,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        }
+      ]
+    },
+    {
+      "id": "sec_bacb15a9fe",
+      "title": {
+        "ar": "",
+        "fr": "Crèmes et Mousses",
+        "en": ""
+      },
+      "items": [
+        {
+          "id": "it_5e35b05fd4",
+          "name": {
+            "ar": "",
+            "fr": "Tiramisu",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 600,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_4fbe0432ce",
+          "name": {
+            "ar": "",
+            "fr": "Mousse au chocolat",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 500,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_1d8c5709e9",
+          "name": {
+            "ar": "",
+            "fr": "Mousse à la pistache",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 600,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_a9aa6152c8",
+          "name": {
+            "ar": "",
+            "fr": "Mousse café",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 500,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_ed605c7065",
+          "name": {
+            "ar": "",
+            "fr": "Mousse caramel",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 600,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_7f3b693f1b",
+          "name": {
+            "ar": "",
+            "fr": "Vérines",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 300,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_42de4f2937",
+          "name": {
+            "ar": "",
+            "fr": "Flan au choix",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 200,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        }
+      ]
+    },
+    {
+      "id": "sec_dc8fbeab4f",
+      "title": {
+        "ar": "",
+        "fr": "Vérines",
+        "en": ""
+      },
+      "items": [
+        {
+          "id": "it_1975f98cbf",
+          "name": {
+            "ar": "",
+            "fr": "Flan au choix",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 200,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        }
+      ]
+    },
+    {
+      "id": "sec_ed98ed46bb",
+      "title": {
+        "ar": "",
+        "fr": "Café",
+        "en": ""
+      },
+      "items": [
+        {
+          "id": "it_97a3e8620e",
+          "name": {
+            "ar": "",
+            "fr": "Espresso (café machine)",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 300,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_7e921d5e83",
+          "name": {
+            "ar": "",
+            "fr": "Double espresso",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 600,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_d7b5497246",
+          "name": {
+            "ar": "",
+            "fr": "Café glacé",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 500,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_5fe7df34fc",
+          "name": {
+            "ar": "",
+            "fr": "Café glacé pistache",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 600,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_2cb43dd33a",
+          "name": {
+            "ar": "",
+            "fr": "Café glacé chocolat",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 600,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_91eebf07f7",
+          "name": {
+            "ar": "",
+            "fr": "Café glacé caramel",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 600,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_5ac5df7802",
+          "name": {
+            "ar": "",
+            "fr": "Café capsule caps",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 400,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_0b9db0346c",
+          "name": {
+            "ar": "",
+            "fr": "Café capsule Nespresso",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 600,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_5c2210b857",
+          "name": {
+            "ar": "",
+            "fr": "Café capsule Lavazza",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 700,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_8fa4dc8e39",
+          "name": {
+            "ar": "",
+            "fr": "Café capsule Illy",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 700,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_89484336f1",
+          "name": {
+            "ar": "",
+            "fr": "Café capsule Richard",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 800,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_b4d93b89bd",
+          "name": {
+            "ar": "",
+            "fr": "Café Florio",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 800,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_21fda25af3",
+          "name": {
+            "ar": "",
+            "fr": "Café richard",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 800,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_3061ee8e17",
+          "name": {
+            "ar": "",
+            "fr": "Lait chaud",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 800,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_b2f1239387",
+          "name": {
+            "ar": "",
+            "fr": "Latté café (café au lait)",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 400,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_a727f4a34a",
+          "name": {
+            "ar": "",
+            "fr": "Latté chocolat",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 400,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        }
+      ]
+    },
+    {
+      "id": "sec_185f9f919a",
+      "title": {
+        "ar": "",
+        "fr": "Cappuccino",
+        "en": ""
+      },
+      "items": [
+        {
+          "id": "it_9949061613",
+          "name": {
+            "ar": "",
+            "fr": "Cappuccino classique",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 500,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_7df9702477",
+          "name": {
+            "ar": "",
+            "fr": "Cappuccino chocolat",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 600,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_f123bb7802",
+          "name": {
+            "ar": "",
+            "fr": "Cappuccino caramel",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 600,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_40d736630e",
+          "name": {
+            "ar": "",
+            "fr": "Cappuccino pistache",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 700,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_08fd2ac33b",
+          "name": {
+            "ar": "",
+            "fr": "Chocolat chaud",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 500,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        }
+      ]
+    },
+    {
+      "id": "sec_ec1ec506e4",
+      "title": {
+        "ar": "",
+        "fr": "Milkshake",
+        "en": ""
+      },
+      "items": [
+        {
+          "id": "it_d0dec5e001",
+          "name": {
+            "ar": "",
+            "fr": "Milkshake banane",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 700,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_7fd8146723",
+          "name": {
+            "ar": "",
+            "fr": "Milkshake chocolat",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 700,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_44767e079a",
+          "name": {
+            "ar": "",
+            "fr": "Milkshake caramel",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 800,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_1f4f255cd8",
+          "name": {
+            "ar": "",
+            "fr": "Milkshake pistache",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 800,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        },
+        {
+          "id": "it_64a976e5f2",
+          "name": {
+            "ar": "",
+            "fr": "Milkshake fruits secs",
+            "en": ""
+          },
+          "desc": {
+            "ar": "",
+            "fr": "",
+            "en": ""
+          },
+          "price": 900,
+          "image": "",
+          "tags": [],
+          "soldOut": false,
+          "hidden": false,
+          "dishOfDay": false
+        }
+      ]
+    }
+  ]
+}
