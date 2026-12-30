@@ -161,7 +161,7 @@
           "id": "it_25e1f40a3e",
           "name": {
             "ar": "",
-            "fr": "Anana-coco",
+            "fr": "Ananas-coco",
             "en": ""
           },
           "desc": {
@@ -752,7 +752,7 @@
           "id": "it_7f3b693f1b",
           "name": {
             "ar": "",
-            "fr": "Vérines",
+            "fr": "Verrines",
             "en": ""
           },
           "desc": {
@@ -766,25 +766,6 @@
           "soldOut": false,
           "hidden": false,
           "dishOfDay": false
-        },
-        {
-          "id": "it_42de4f2937",
-          "name": {
-            "ar": "",
-            "fr": "Flan au choix",
-            "en": ""
-          },
-          "desc": {
-            "ar": "",
-            "fr": "",
-            "en": ""
-          },
-          "price": 200,
-          "image": "",
-          "tags": [],
-          "soldOut": false,
-          "hidden": false,
-          "dishOfDay": false
         }
       ]
     },
@@ -792,7 +773,7 @@
       "id": "sec_dc8fbeab4f",
       "title": {
         "ar": "",
-        "fr": "Vérines",
+        "fr": "Verrines",
         "en": ""
       },
       "items": [
@@ -943,7 +924,7 @@
           "id": "it_5ac5df7802",
           "name": {
             "ar": "",
-            "fr": "Café capsule caps",
+            "fr": "Café capsule Caps",
             "en": ""
           },
           "desc": {
@@ -1057,7 +1038,7 @@
           "id": "it_21fda25af3",
           "name": {
             "ar": "",
-            "fr": "Café richard",
+            "fr": "Café Richard",
             "en": ""
           },
           "desc": {

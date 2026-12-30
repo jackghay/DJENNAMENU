@@ -25,7 +25,7 @@
               "price": 800
             },
             {
-              "name": "Anana-coco",
+              "name": "Ananas-coco",
               "price": 800
             },
             {
@@ -189,18 +189,14 @@
               "price": 600
             },
             {
-              "name": "Vérines",
+              "name": "Verrines",
               "price": 300
-            },
-            {
-              "name": "Flan au choix",
-              "price": 200
             }
           ]
         },
         {
           "id": "sec_dc8fbeab4f",
-          "title": "Vérines",
+          "title": "Verrines",
           "items": [
             {
               "name": "Flan au choix",
@@ -251,7 +247,7 @@
               "price": 600
             },
             {
-              "name": "Café capsule caps",
+              "name": "Café capsule Caps",
               "price": 400
             },
             {
@@ -275,7 +271,7 @@
               "price": 800
             },
             {
-              "name": "Café richard",
+              "name": "Café Richard",
               "price": 800
             },
             {
