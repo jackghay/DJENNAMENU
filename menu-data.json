@@ -17,10 +17,6 @@
           "title": "Mojitos",
           "items": [
             {
-              "name": "Classique",
-              "price": 700
-            },
-            {
               "name": "Gold",
               "price": 800
             },
